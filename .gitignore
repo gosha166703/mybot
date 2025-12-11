@@ -1,4 +1,5 @@
 settings.py
+setting.py
 *.log
 .vscode/
 .idea/
